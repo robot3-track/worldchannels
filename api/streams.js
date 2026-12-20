@@ -1098,6 +1098,18 @@ const staticStreams = [
     lon: -80.1918
   },
   {
+    id: "sports-us-peacocl",
+    name: "Peacock Live Sports",
+    url: "https://g001-vod-us-cmaf-prd-mc.cdn.peacocktv.com/pub/global/VcW/kD4/PCK_1619598362866.3416_01/cmaf/mpeg_cbcs/master_cmaf.m3u8?c3.ri=5002998637985040003",
+    category: "sports",
+    category: "world cup",
+    country: "US",
+    logo: "https://corporate.comcast.com/media/img/1000w/2020/07/corporate_Web-Publishing_Peacock-Premier_16x9_Thumbnail.jpg",
+    status: "online",
+    lat: 25.7617,
+    lon: -80.1918
+  },
+  {
     id: "sports-us-telemundo2",
     name: "Telemundo EN VIVO HD (Server 2)",
     url: "https://tv.topmediatv.net:25463/live/TopMediaWeb/bOteTR8ED1/143.m3u8",
