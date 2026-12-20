@@ -1039,6 +1039,17 @@ const staticStreams = [
     lon: 12.5674,
   },
   {
+    id: "news-kctv",
+    name: "KCTV North Korea",
+    url: "https://live.koryocdn.org/kctv/index.m3u8",
+    category: "news",
+    country: "KP",
+    logo: "https://upload.wikimedia.org/wikipedia/commons/2/26/Logo_of_the_Korean_Central_Television.svg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+    status: "online",
+    lat: 39.019,
+    lon: 125.738,
+  },
+  {
     id: "sports-tyc-sports",
     name: "TYC Sports (Argentina)",
     url: "https://tv.topmediatv.net:25463/live/TopMediaWeb/bOteTR8ED1/8631.m3u8",
