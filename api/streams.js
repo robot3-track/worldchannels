@@ -1003,16 +1003,75 @@ function parseM3U(data, category) {
 // Full static list from server.ts (High-priority stable streams)
 const staticStreams = [
   // --- SPORTS (Category: sports, Country: Global/Specific) ---
-  {
-    id: "sports-redbull-live",
-    name: "Red Bull TV",
-    url: "https://rbmn-live.akamaized.net/hls/live/590964/BoRB-AT/master.m3u8",
+    {
+    id: "sports-fussball-tv",
+    name: "Fussball.TV (Germany)",
+    url: "https://cp11.adabmedia.com/hls2/sport.m3u8?nocache=1782057214460",
     category: "sports",
-    country: "Global",
-    logo: "https://static.wikia.nocookie.net/logopedia/images/3/3c/Red_Bull_TV.svg/revision/latest?cb=20180423100712",
+    category: "world cup",
+    country: "DE",
+    logo: "https://static.wikia.nocookie.net/logopedia/images/6/61/Sportdigital_Fu%C3%9Fball_stacked.svg/revision/latest?cb=20240715195802",
     status: "online",
-    lat: 47.8095, // Salzburg, Austria
-    lon: 13.0550,
+    lat: 48.1351, // Munich, Germany
+    lon: 11.5820,
+  },
+  {
+    id: "country-us-crunchyroll",
+    name: "Crunchyroll US",
+    url: "https://aka-live1050.delivery.roku.com/cdd53068-81e9-4898-999d-7f4f6d0b28ad/t2-origin/out/v1/live.m3u8",
+    category: "country",
+    country: "US",
+    logo: "https://upload.wikimedia.org/wikipedia/commons/0/08/Crunchyroll_Logo.png",
+    status: "online",
+    lat: 38.9072, // Washington D.C., US
+    lon: -77.0369,
+  },
+  {
+    id: "country-us-animexhidive",
+    name: "Anime X Hidive",
+    url: "https://wurlrainbowmedia.global.transmit.live/hls/68c497de18e2a74e37774fb3/v1/amc_anime_x_hidive_1/lg_us/latest/main/hls/playlist.m3u8",
+    category: "country",
+    country: "US",
+    logo: "https://cdn.cookielaw.org/logos/9ba987d0-417d-4455-ab02-764b3dc7f03e/01905b7a-3996-73c3-a7b6-1b4cedb97d6d/f62c8641-1f86-4368-b917-1f6693841a1b/HIDIVELogoPNG.png",
+    status: "online",
+    lat: 38.9072, // Washington D.C., US
+    lon: -77.0369,
+  },
+  { 
+    id: "sports-caze-tv", 
+    name: "Caze TV (Brazil Streaming)", 
+    url: "https://dfr80qz435crc.cloudfront.net/MNOP/Amagi/Caze/Caze_TV_BR/Caze_TV.m3u8", 
+    isEmbed: false,
+    category: "sports", 
+    category: "world cup",
+    country: "BR", 
+    logo: "https://static.wikia.nocookie.net/logopedia/images/e/e9/CazeTV2022.svg/revision/latest?cb=20250319222352", 
+    status: "online", 
+    lat: -14.2350,
+    lon: -51.9253,
+  },
+  {
+    id: "country-us-disneyjr",
+    name: "Disney Jr. US",
+    url: "https://s2.bufaloweb.com/bufalo21/index.m3u8",
+    category: "country",
+    country: "US",
+    logo: "https://static.wikia.nocookie.net/logopedia/images/4/48/DisneyJr3Dver.png/revision/latest?cb=20240601030018",
+    status: "online",
+    lat: 38.9072, // Washington D.C., US
+    lon: -77.0369,
+  },
+  {
+    id: "sports-us-telemundo2",
+    name: "Telemundo Sports",
+    url: "https://nbculocallive.akamaized.net/hls/live/2037499/puertorico/stream1/master.m3u8",
+    category: "sports",
+    category: "world cup",
+    country: "US",
+    logo: "https://upload.wikimedia.org/wikipedia/commons/6/68/Telemundo_logo_2018.svg",
+    status: "online",
+    lat: 25.7617,
+    lon: -80.1918
   },
   {
     id: "sports-bein-fr",
@@ -1098,18 +1157,6 @@ const staticStreams = [
     lon: -80.1918
   },
   {
-    id: "sports-us-peacocl",
-    name: "Peacock Live Sports",
-    url: "https://g001-vod-us-cmaf-prd-mc.cdn.peacocktv.com/pub/global/VcW/kD4/PCK_1619598362866.3416_01/cmaf/mpeg_cbcs/master_cmaf.m3u8?c3.ri=5002998637985040003",
-    category: "sports",
-    category: "world cup",
-    country: "US",
-    logo: "https://corporate.comcast.com/media/img/1000w/2020/07/corporate_Web-Publishing_Peacock-Premier_16x9_Thumbnail.jpg",
-    status: "online",
-    lat: 25.7617,
-    lon: -80.1918
-  },
-  {
     id: "sports-us-telemundo2",
     name: "Telemundo EN VIVO HD (Server 2)",
     url: "https://tv.topmediatv.net:25463/live/TopMediaWeb/bOteTR8ED1/143.m3u8",
@@ -1182,18 +1229,6 @@ const staticStreams = [
     lon: -80.1918
   },
   {
-    id: "sports-fussball-tv",
-    name: "Fussball.TV (Germany)",
-    url: "https://cp11.adabmedia.com/hls2/sport.m3u8?nocache=1782057214460",
-    category: "sports",
-    category: "world cup",
-    country: "DE",
-    logo: "https://static.wikia.nocookie.net/logopedia/images/6/61/Sportdigital_Fu%C3%9Fball_stacked.svg/revision/latest?cb=20240715195802",
-    status: "online",
-    lat: 48.1351, // Munich, Germany
-    lon: 11.5820,
-  },
-  {
     id: "sports-uzbekistan-sport",
     name: "Sport Uzbekistan",
     url: "https://stream9.itv.uz/t/EbO9UWuxHhEUHe_q9Bj_0Q/e/1759836672/1004/tracks-v1a1/timeshift_rel-74.m3u8",
@@ -1240,6 +1275,40 @@ const staticStreams = [
     status: "online",
     lat: 4.5709, // Colombia
     lon: -74.2973, 
+  },
+  { 
+    id: "newss-sabc-tv", 
+    name: "SABC News (South Africa Streaming)", 
+    url: "https://sabconetanw.cdn.mangomolo.com/news/smil:news.stream.smil/chunklist_b250000_t64MjQwcA==.m3u8", 
+    isEmbed: false, // Set to false since this is a direct .mpd stream manifest link, not an iframe embed page
+    category: "news", 
+    country: "ZA", 
+    logo: "https://static.wikia.nocookie.net/logopedia/images/2/2d/Snapshot_314.PNG/revision/latest?cb=20230710211237", 
+    status: "online", 
+    lat: -30.5595,
+    lon: 22.9375,
+  },
+  {
+    id:"sports-fubotv-sports",
+    name: "Fubo Sports Network",
+    url: "https://live-manifest.production-public.tubi.io/live/d8c035df-1076-4aa6-8628-da2ec80781f9/playlist.m3u8", // High quality, stable Fubo Sports Network stream
+    category: "sports",
+    country: "US",
+    logo: "https://static.wikia.nocookie.net/logopedia/images/1/1e/2023-fubotv-new-logo-design-2-520x321.png/revision/latest?cb=20230519120710",
+    status: "online",
+    lat: 40.7128, // New York City, US (FuboTV HQ)
+    lon: -74.0060,
+  },
+  {
+    id:"sports-fubotv-backup",
+    name: "Fubo Sports Network",
+    url: "https://ad993ce7.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/TEdfRnVib1Nwb3J0c05ldHdvcmtfSExT/playlist.m3u8", // High quality, stable Fubo Sports Network stream
+    category: "sports",
+    country: "US",
+    logo: "https://static.wikia.nocookie.net/logopedia/images/1/1e/2023-fubotv-new-logo-design-2-520x321.png/revision/latest?cb=20230519120710",
+    status: "online",
+    lat: 40.7128, // New York City, US (FuboTV HQ)
+    lon: -74.0060,
   },
   {
     id: "sports-winsport-1",
@@ -1595,39 +1664,6 @@ const staticStreams = [
     status: "online",
     lat: 23.6850, // Dhaka, Bangladesh
     lon: 90.3563,
-  },
-  {
-    id: "country-us-crunchyroll",
-    name: "Crunchyroll US",
-    url: "https://aka-live1050.delivery.roku.com/cdd53068-81e9-4898-999d-7f4f6d0b28ad/t2-origin/out/v1/live.m3u8",
-    category: "country",
-    country: "US",
-    logo: "https://upload.wikimedia.org/wikipedia/commons/0/08/Crunchyroll_Logo.png",
-    status: "online",
-    lat: 38.9072, // Washington D.C., US
-    lon: -77.0369,
-  },
-  {
-    id: "country-us-animexhidive",
-    name: "Anime X Hidive",
-    url: "https://wurlrainbowmedia.global.transmit.live/hls/68c497de18e2a74e37774fb3/v1/amc_anime_x_hidive_1/lg_us/latest/main/hls/playlist.m3u8",
-    category: "country",
-    country: "US",
-    logo: "https://cdn.cookielaw.org/logos/9ba987d0-417d-4455-ab02-764b3dc7f03e/01905b7a-3996-73c3-a7b6-1b4cedb97d6d/f62c8641-1f86-4368-b917-1f6693841a1b/HIDIVELogoPNG.png",
-    status: "online",
-    lat: 38.9072, // Washington D.C., US
-    lon: -77.0369,
-  },
-  {
-    id: "country-us-disneyjr",
-    name: "Disney Jr. US",
-    url: "https://s2.bufaloweb.com/bufalo21/index.m3u8",
-    category: "country",
-    country: "US",
-    logo: "https://static.wikia.nocookie.net/logopedia/images/4/48/DisneyJr3Dver.png/revision/latest?cb=20240601030018",
-    status: "online",
-    lat: 38.9072, // Washington D.C., US
-    lon: -77.0369,
   },
   {
     id: "country-us-disneyjr2",
@@ -2130,19 +2166,6 @@ const staticStreams = [
     lon: -58.3816,
   },
   { 
-    id: "sports-caze-tv", 
-    name: "Caze TV (Brazil Streaming)", 
-    url: "https://dfr80qz435crc.cloudfront.net/MNOP/Amagi/Caze/Caze_TV_BR/Caze_TV.m3u8", 
-    isEmbed: false,
-    category: "sports", 
-    category: "world cup",
-    country: "BR", 
-    logo: "https://static.wikia.nocookie.net/logopedia/images/e/e9/CazeTV2022.svg/revision/latest?cb=20250319222352", 
-    status: "online", 
-    lat: -14.2350,
-    lon: -51.9253,
-  },
-  { 
     id: "sports-caze-1080", 
     name: "Caze TV 1080p (Brazil Streaming)", 
     url: "https://dfr80qz435crc.cloudfront.net/MNOP/Amagi/Caze/Caze_TV_BR/1080p-vtt/index.m3u8?ROGERIOTORRES", 
@@ -2375,18 +2398,6 @@ const staticStreams = [
     status: "online",
     lat: 28.6139, // New Delhi, India
     lon: 77.2090,
-  },
-  {
-    id: "sports-us-telemundo2",
-    name: "Telemundo Sports",
-    url: "https://nbculocallive.akamaized.net/hls/live/2037499/puertorico/stream1/master.m3u8",
-    category: "sports",
-    category: "world cup",
-    country: "US",
-    logo: "https://upload.wikimedia.org/wikipedia/commons/6/68/Telemundo_logo_2018.svg",
-    status: "online",
-    lat: 25.7617,
-    lon: -80.1918
   },
   {
     id: "sports-setanta-2",
