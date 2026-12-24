@@ -1003,7 +1003,29 @@ function parseM3U(data, category) {
 // Full static list from server.ts (High-priority stable streams)
 const staticStreams = [
   // --- SPORTS (Category: sports, Country: Global/Specific) ---
-    {
+  {
+    id: "sports-nba-channel",
+    name: "NBA Channel (US)",
+    url: "https://amg00556-amg00556c3-firetv-us-6060.playouts.now.amagi.tv/playlist.m3u8", // M3U8 Link
+    category: "sports",
+    country: "US",
+    logo: "https://cdn.mos.cms.futurecdn.net/96UrEmW9kMVR2AeK35apbG.jpg",
+    status: "online",
+    lat: 38.9072, // Washington, D.C.
+    lon: -77.0369,
+  },
+  {
+    id: "sports-nba-channel2",
+    name: "NBA Channel Server 2 (US)",
+    url: "https://tv.topmediatv.net:25463/live/TopMediaWeb/bOteTR8ED1/402.m3u8", // M3U8 Link
+    category: "sports",
+    country: "US",
+    logo: "https://cdn.mos.cms.futurecdn.net/96UrEmW9kMVR2AeK35apbG.jpg",
+    status: "online",
+    lat: 38.9072, // Washington, D.C.
+    lon: -77.0369,
+  },
+  {
     id: "sports-fussball-tv",
     name: "Fussball.TV (Germany)",
     url: "https://cp11.adabmedia.com/hls2/sport.m3u8?nocache=1782057214460",
@@ -1033,6 +1055,28 @@ const staticStreams = [
     category: "country",
     country: "US",
     logo: "https://cdn.cookielaw.org/logos/9ba987d0-417d-4455-ab02-764b3dc7f03e/01905b7a-3996-73c3-a7b6-1b4cedb97d6d/f62c8641-1f86-4368-b917-1f6693841a1b/HIDIVELogoPNG.png",
+    status: "online",
+    lat: 38.9072, // Washington D.C., US
+    lon: -77.0369,
+  },
+  {
+    id: "country-us-cnn",
+    name: "CNN NOW",
+    url: "https://amg01448-samsungin-cnnnow-samsungin-4npqg.amagi.tv/playlist/amg01448-samsungin-cnnnow-samsungin/playlist.m3u8",
+    category: "country",
+    country: "US",
+    logo: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/CNN_Logo_%282014%29.svg/1920px-CNN_Logo_%282014%29.svg.png",
+    status: "online",
+    lat: 38.9072, // Washington D.C., US
+    lon: -77.0369,
+  },
+  {
+    id: "country-us-cnn2",
+    name: "CNN NOW (Server 2)",
+    url: "https://mflixott.com/tv/toffee-by-maruf/live.php?id=cnn&e=.m3u8",
+    category: "country",
+    country: "US",
+    logo: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/CNN_Logo_%282014%29.svg/1920px-CNN_Logo_%282014%29.svg.png",
     status: "online",
     lat: 38.9072, // Washington D.C., US
     lon: -77.0369,
@@ -1072,6 +1116,29 @@ const staticStreams = [
     status: "online",
     lat: 25.7617,
     lon: -80.1918
+  },
+  {
+    id:"news-telemundo-52",
+    name: "Telemundo 52",
+    url: "https://nbculocallive.akamaized.net/hls/live/2037084/losangeles/stream6/master.m3u8",
+    category: "news",
+    country: "US",
+    logo: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/Telemundo_logo_2018.svg/1920px-Telemundo_logo_2018.svg.png",
+    status: "online",
+    lat: 34.0522, // Los Angeles, California, USA
+    lon: -118.2437,
+  },
+  {
+    id: "sports-telemundo-analysis",
+    name: "Telemundo Sports Analysis",
+    url: "https://d1rqgw5gocwo9i.cloudfront.net/10009/99951459/hls/master.m3u8?ads.xumo_channelId=99951459&ads.asnw=169843&ads.afid=442535792&ads.sfid=23780352&ads.caid=telemundodeportesahora_linear&ads.csid=xumo_",
+    category: "sports",
+    category: "world cup",
+    country: "US",
+    logo: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/Telemundo_logo_2018.svg/1920px-Telemundo_logo_2018.svg.png",
+    status: "online",
+    lat: 34.0522, // Los Angeles, California, USA
+    lon: -118.2437,
   },
   {
     id: "sports-bein-fr",
@@ -2252,28 +2319,6 @@ const staticStreams = [
     lon: 32.8597,
   },
   {
-    id: "sports-nba-channel",
-    name: "NBA Channel (US)",
-    url: "https://amg00556-amg00556c3-firetv-us-6060.playouts.now.amagi.tv/playlist.m3u8", // M3U8 Link
-    category: "sports",
-    country: "US",
-    logo: "https://cdn.mos.cms.futurecdn.net/96UrEmW9kMVR2AeK35apbG.jpg",
-    status: "online",
-    lat: 38.9072, // Washington, D.C.
-    lon: -77.0369,
-  },
-  {
-    id: "sports-nba-channel2",
-    name: "NBA Channel Server 2 (US)",
-    url: "https://tv.topmediatv.net:25463/live/TopMediaWeb/bOteTR8ED1/402.m3u8", // M3U8 Link
-    category: "sports",
-    country: "US",
-    logo: "https://cdn.mos.cms.futurecdn.net/96UrEmW9kMVR2AeK35apbG.jpg",
-    status: "online",
-    lat: 38.9072, // Washington, D.C.
-    lon: -77.0369,
-  },
-  {
     id: "sports-nba-cola",
     name: "Cola Live NBA (Vietnam)",
     url: "https://live05.grita.app/live/19919577.m3u8", // M3U8 Link
@@ -2421,29 +2466,6 @@ const staticStreams = [
     status: "offline",
     lat: 15.8700, // Thailand
     lon: 100.9925,
-  },
-  {
-    id:"news-telemundo-52",
-    name: "Telemundo 52",
-    url: "https://nbculocallive.akamaized.net/hls/live/2037084/losangeles/stream6/master.m3u8",
-    category: "news",
-    country: "US",
-    logo: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/Telemundo_logo_2018.svg/1920px-Telemundo_logo_2018.svg.png",
-    status: "online",
-    lat: 34.0522, // Los Angeles, California, USA
-    lon: -118.2437,
-  },
-  {
-    id: "sports-telemundo-analysis",
-    name: "Telemundo Sports Analysis",
-    url: "https://d1rqgw5gocwo9i.cloudfront.net/10009/99951459/hls/master.m3u8?ads.xumo_channelId=99951459&ads.asnw=169843&ads.afid=442535792&ads.sfid=23780352&ads.caid=telemundodeportesahora_linear&ads.csid=xumo_",
-    category: "sports",
-    category: "world cup",
-    country: "US",
-    logo: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/Telemundo_logo_2018.svg/1920px-Telemundo_logo_2018.svg.png",
-    status: "online",
-    lat: 34.0522, // Los Angeles, California, USA
-    lon: -118.2437,
   },
   {
     id: "sports-tvr-sport",
@@ -3484,28 +3506,6 @@ const staticStreams = [
     status: "online",
     lat: -6.2088, // Jakarta, Indonesia
     lon: 106.8456,
-  },
-  {
-    id: "country-us-cnn",
-    name: "CNN NOW",
-    url: "https://amg01448-samsungin-cnnnow-samsungin-4npqg.amagi.tv/playlist/amg01448-samsungin-cnnnow-samsungin/playlist.m3u8",
-    category: "country",
-    country: "US",
-    logo: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/CNN_Logo_%282014%29.svg/1920px-CNN_Logo_%282014%29.svg.png",
-    status: "online",
-    lat: 38.9072, // Washington D.C., US
-    lon: -77.0369,
-  },
-  {
-    id: "country-us-cnn2",
-    name: "CNN NOW (Server 2)",
-    url: "https://mflixott.com/tv/toffee-by-maruf/live.php?id=cnn&e=.m3u8",
-    category: "country",
-    country: "US",
-    logo: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/CNN_Logo_%282014%29.svg/1920px-CNN_Logo_%282014%29.svg.png",
-    status: "online",
-    lat: 38.9072, // Washington D.C., US
-    lon: -77.0369,
   },
   {
     id: "country-id-tvrf",
